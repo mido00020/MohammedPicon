@@ -1,3 +1,3 @@
-1.8.2
-enigma2-plugin-extensions-mohammedpicon_1.8.2_all.ipk
-d034b71dec77135110909176b33ff3fb3190b8577f482c97dfc28e0206fb820c
+1.8.3
+enigma2-plugin-extensions-mohammedpicon_1.8.3_all.ipk
+faaff98dcd2214bd4a44beea31ea080bd016bf94ddd561d285280da1c3ddb91a
